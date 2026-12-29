@@ -1,0 +1,1 @@
+# Wardline EHR uses only the Python standard library (no pip packages required).

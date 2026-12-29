@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: wardline-ehr
+    runtime: python
+    plan: free
+    buildCommand: echo "No external dependencies"
+    startCommand: python server.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
